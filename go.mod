@@ -1,4 +1,4 @@
-module golang.org/x/crypto
+module golibs.io/crypto
 
 go 1.26.0
 
